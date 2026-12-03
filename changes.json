@@ -21152,7 +21152,8 @@
     "version": "26.4-snapshot-3",
     "tags": [
       "pack",
-      "breaking"
+      "breaking",
+      "obsolete"
     ],
     "content": "Data pack format has been increased to `123.0`."
   },
@@ -21161,7 +21162,8 @@
     "version": "26.4-snapshot-3",
     "tags": [
       "pack",
-      "breaking"
+      "breaking",
+      "obsolete"
     ],
     "content": "Resource pack format has been increased to `100.0`."
   },
@@ -21305,17 +21307,19 @@
     "group": "26.4",
     "version": "26.4-snapshot-5",
     "tags": [
-      "component"
+      "component",
+      "breaking"
     ],
-    "content": "Made the `sound` field of the `consumable` data component fully optional; it defaults to `entity.generic.eat`."
+    "content": "Made the `sound` field of the `consumable` data component fully optional. It defaulted to `entity.generic.eat`, now it plays no sound."
   },
   {
     "group": "26.4",
     "version": "26.4-snapshot-5",
     "tags": [
-      "component"
+      "component",
+      "breaking"
     ],
-    "content": "Made the `equip_sound` and `shearing_sound` fields of the `equippable` data component optional, they default to `item.armor.equip_generic` and `item.shears.snip`, respectively."
+    "content": "Made the `equip_sound` and `shearing_sound` fields of the `equippable` data component fully optional. They defaulted to `item.armor.equip_generic` and `item.shears.snip` respectively, now they play no sound."
   },
   {
     "group": "26.4",
